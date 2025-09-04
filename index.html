@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slidezy.js: A Lightweight Vanilla JavaScript Slide Library</title>
+    <meta
+        name="description"
+        content="Slidezy.js is a lightweight and simple slide library written in pure JavaScript. It is designed for great user experience (no dependencies, fully customizable, supports URL state persistence)."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+        rel="stylesheet"
+        href="./assets/highlight/styles.css"
+        media="all"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" media="all" />
+    <link rel="stylesheet" href="./src/slidezy.css" />    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .slidezy-slide {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .slide-1 {
+            background-color: beige;
+        }
+
+        .slide-2 {
+            background-color: cadetblue;
+        }
+
+        .slide-3 {
+            background-color: cornflowerblue;
+        }
+
+        .slide-4 {
+            background-color: coral;
+        }
+
+        .slide-5 {
+            background-color: darkcyan;
+        }
+
+        .slide-6 {
+            background-color: darkolivegreen;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Slidezy.js</h1>
+            <div class="header__tagline">
+                A lightweight and simple slide library built with pure
+                JavaScript.
+            </div>
+            <a
+                href="https://github.com/lyquochuy1988/slidely"
+                class="header__github"
+                target="_blank"
+                ><img src="./assets/github.svg" alt="View on GitHub"
+            /></a>
+        </div>
+    </header>
+    <!-- /HEADER -->
+
+    <!-- CONTAINER -->
+    <div class="container content">
+        <h2 data-bullet="1" class="title" id="try-it-out">Try It Out</h2>
+        <p>
+            Slidezy is a lightweight <strong>slide library</strong> built with
+            pure JavaScript. (<a
+                href="https://github.com/lyquochuy1988/slidely"
+                >Source code available on GitHub</a
+            >)
+        </p>
+
+        <ul>
+            <li>No dependencies</li>
+            <li>Fully customizable with CSS</li>
+            <li>Supports URL state persistence</li>
+            <li>Simple and intuitive API</li>
+            <li>Lightweight and optimized</li>
+        </ul>
+
+        <p>Here are some examples of how to use Slidezy:</p>
+
+        <!-- Sample 1 -->
+        <p><strong>1. Basic Slide Demo</strong></p>
+        <div id="basic-slider">
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>        
+
+        <!-- Pagination Slide -->
+        <p><strong>2. Pagination Slide Demo</strong></p>
+        <div id="pagination-slider">
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>  
+        
+        <!-- Items Slide -->
+        <p><strong>3. Items Slide Demo</strong></p>
+        <div id="items-slider">
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>     
+
+        <!-- Infinite Loop Slide -->
+        <p><strong>3. Infinite Loop Slide Demo</strong></p>
+        <div id="infinite-loop-slider">
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>
+
+        <!-- Autoplay Slide -->
+        <p><strong>3. Autoplay Slide Demo</strong></p>
+        <div id="autoplay-slider">
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>
+        
+
+        <h2 data-bullet="2" class="title" id="installation">
+            Installation
+        </h2>
+
+        <table class="methods">
+            <thead>
+                <tr>
+                    <th>Method</th>
+                    <th class="w60">Steps</th>
+                </tr>
+            </thead>
+            <tr>
+                <td>Direct Download</td>
+                <td>
+                    <a
+                        href="https://github.com/lyquochuy1988/slidely/archive/refs/heads/main.zip"
+                        title="Download Slidezy"
+                    >
+                        Download ZIP
+                    </a>
+                    <p>
+                        Simply extract the ZIP file and use the
+                        <code>slidely.min.js</code> and
+                        <code>slidely.min.css</code> files in your project.
+                    </p>
+                </td>
+            </tr>
+        </table>
+
+        <p>
+            Slidezy provides a small CSS file that you can include directly
+            via a CDN link. This makes it easy to integrate into your
+            project and customize as needed.
+        </p>
+
+        <p>Include the Slidezy JavaScript file in your project:</p>
+
+        <pre
+            class="html"
+        ><code>&lt;script src=&quot;https://cdn.jsdelivr.net/gh/lyquochuy1988/slidely@v1.0.0/slidely.min.js&quot;&gt;&lt;/script&gt;</code></pre>
+        <blockquote>
+                You can use the
+                <a
+                    href="https://github.com/lyquochuy1988/slidely/releases"
+                    target="_blank"
+                    >released</a
+                >
+                versions of Slidezy available here.
+            </blockquote>
+
+            <h2 data-bullet="3" class="title" id="usage">Usage</h2>
+            <p>Here’s the basic HTML structure you’ll need to set up Slidezy:</p>
+
+            <pre class="html"><code>
+&lt;div id=&quot;basic-slider&quot;&gt;
+    &lt;div class=&quot;slide-1&quot;&gt;Slide 1&lt;/div&gt;
+    &lt;div class=&quot;slide-2&quot;&gt;Slide 2&lt;/div&gt;
+    &lt;div class=&quot;slide-3&quot;&gt;Slide 3&lt;/div&gt;
+    &lt;div class=&quot;slide-4&quot;&gt;Slide 4&lt;/div&gt;
+    &lt;div class=&quot;slide-5&quot;&gt;Slide 5&lt;/div&gt;
+    &lt;div class=&quot;slide-6&quot;&gt;Slide 6&lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+
+
+            <p>And here’s how you can use it with JavaScript:</p>
+
+            <pre class="javascript"><code>
+new Slidezy(&quot;#basic-slider&quot;, {
+    items: 3,
+});
+</code></pre>
+
+
+            <h2 data-bullet="4" class="title" id="options">Options</h2>
+            <table class="methods">
+                <thead>
+                    <tr>
+                        <th>Option</th>
+                        <th>Type</th>
+                        <th class="w60">Description</th>
+                    </tr>
+                </thead>
+                <tr>
+                    <td>items</td>
+                    <td>number</td>
+                    <td>
+                        Number of slides you want to display (default:
+                        <code>1</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>speed</td>
+                    <td>number</td>
+                    <td>
+                        The number of milliseconds you want each slide to move (default:
+                        <code>300</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>loop</td>
+                    <td>boolean</td>
+                    <td>
+                        infinite or not (default:
+                        <code>false</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>slideBy</td>
+                    <td>number</td>
+                    <td>
+                        number of slides you want to move at a time (default:
+                        <code>1</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>nav</td>
+                    <td>boolean</td>
+                    <td>
+                        Show navigation pagination (default:
+                        <code>false</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>controls</td>
+                    <td>boolean</td>
+                    <td>
+                        Show navigation bar, back or next (default:
+                        <code>true</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>autoplay</td>
+                    <td>boolean</td>
+                    <td>
+                        auto run or not (default:
+                        <code>false</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>autoplayTimeout</td>
+                    <td>boolean</td>
+                    <td>
+                        number of milliseconds for slide to run automatically (default:
+                        <code>3000</code>)
+                    </td>
+                </tr>
+                <tr>
+                    <td>autoplayHoverPause</td>
+                    <td>boolean</td>
+                    <td>
+                        when moving into a slide, autoplay will stop, and when moving out of a slide, autoplay will start. (default:
+                        <code>true</code>)
+                    </td>
+                </tr>
+            </table>
+
+            <h2 data-bullet="5" class="title" id="api">API</h2>            
+
+            <footer class="footer">
+                <p>
+                    This is a small project created to demonstrate slide
+                    functionality in vanilla JavaScript.
+                </p>                
+            </footer>
+    </div>
+    <!-- /CONTAINER -->
+
+    <script src="./assets/highlight/highlight.js"></script>
+    <script src="./src/slidezy.js"></script>
+    <script>
+        // Highlight code
+        hljs.initHighlightingOnLoad();
+
+        // Basic slides
+        new Slidezy("#basic-slider");
+
+        // Pagination slides
+        new Slidezy("#pagination-slider", {
+            nav: true,
+        });
+
+        // Items slides
+        new Slidezy("#items-slider", {
+            items: 3,
+        });
+
+        // Infinite loop slides
+        new Slidezy("#infinite-loop-slider", {
+            loop: true,
+        });
+
+        // Autoplay slides
+        new Slidezy("#autoplay-slider", {
+            items: 3,
+            autoplay: true,
+            loop: true,
+        });
+    </script>
+</body>
+</html>
